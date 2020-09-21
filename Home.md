@@ -5,8 +5,12 @@
 * [About](#about)
 * [Tooling](#tooling)
 * [Setup](#setup)
+* [Server API](#api)
+* [License](#license)
 
-## Create a slack team and slackbot(You can skip this section if you already have a slack bot API token)
+## Setup
+
+### Create a slack team and slackbot(You can skip this section if you already have a slack bot API token)
 
 Follow the below steps to create a slack team and then a slack bot. You can skip this step if you already have a team and are the admin.
 
@@ -30,6 +34,3 @@ Now that team is created, let us create a slack bot
 4. Provide a bot name. Ex: wolfpack-bot and click on Add Bot integration
 5. In the Setup instruction page: `Copy and store the API Token`. Ex: xoxb-22672546-n1X9APk3D0tfksr81NJj6VAM
 6. Save the integration
-
-* [Server API](#api)
-* [License](#license)
